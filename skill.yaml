@@ -1,0 +1,6 @@
+name: "bilibili_ops"
+title: "Bilibili Ops"
+description: "触发词「帮我运营B站」。B站UP主运营全流程：分区与定位、选题与脚本、标题封面、投稿与合集、弹幕评论运营、专栏/动态、数据复盘（完播、互动、三连）。"
+category: "Social media"
+include_in_prompt: true
+version: "0.1.0"
